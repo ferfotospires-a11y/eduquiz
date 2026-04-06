@@ -1,0 +1,103 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile and progress statistics",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "email": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "gender": { "type": "string", "enum": ["boy", "girl"] },
+        "streak": { "type": "integer" },
+        "lastActive": { "type": "string", "format": "date-time" },
+        "totalPoints": { "type": "integer" },
+        "xp": { "type": "integer" },
+        "level": { "type": "integer" },
+        "completedQuizzesCount": { "type": "integer" },
+        "quizzesDoneToday": { "type": "integer" },
+        "lastQuizDate": { "type": "string", "format": "date" }
+      },
+      "required": ["uid", "email"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "School subject (e.g., Mathematics, Science)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "icon": { "type": "string" }
+      },
+      "required": ["id", "name"]
+    },
+    "Quiz": {
+      "title": "Quiz",
+      "description": "A quiz containing multiple questions",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "subjectId": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] }
+      },
+      "required": ["id", "subjectId", "title"]
+    },
+    "Question": {
+      "title": "Question",
+      "description": "A single quiz question",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "quizId": { "type": "string" },
+        "text": { "type": "string" },
+        "options": { "type": "array", "items": { "type": "string" } },
+        "correctOptionIndex": { "type": "integer" },
+        "explanationShort": { "type": "string" },
+        "explanationDetailed": { "type": "string" },
+        "memoryTip": { "type": "string" }
+      },
+      "required": ["id", "quizId", "text", "options", "correctOptionIndex"]
+    },
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "User's progress on a specific quiz",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "quizId": { "type": "string" },
+        "bestScore": { "type": "integer" },
+        "lastAttemptDate": { "type": "string", "format": "date-time" },
+        "completed": { "type": "boolean" }
+      },
+      "required": ["userId", "quizId"]
+    },
+    "QuizAttempt": {
+      "title": "QuizAttempt",
+      "description": "A single completed quiz attempt",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "subjectId": { "type": "string" },
+        "subjectName": { "type": "string" },
+        "score": { "type": "integer" },
+        "totalQuestions": { "type": "integer" },
+        "correctAnswers": { "type": "integer" },
+        "incorrectAnswers": { "type": "integer" },
+        "durationSeconds": { "type": "integer" },
+        "completedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "subjectId", "score", "totalQuestions", "completedAt"]
+    }
+  },
+  "firestore": {
+    "users": { "schema": "User", "description": "User profiles" },
+    "subjects": { "schema": "Subject", "description": "Available school subjects" },
+    "quizzes": { "schema": "Quiz", "description": "Available quizzes" },
+    "questions": { "schema": "Question", "description": "Questions for each quiz" },
+    "userProgress": { "schema": "UserProgress", "description": "User progress tracking" },
+    "quizAttempts": { "schema": "QuizAttempt", "description": "History of quiz attempts" }
+  }
+}

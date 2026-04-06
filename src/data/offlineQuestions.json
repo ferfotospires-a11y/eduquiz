@@ -1,0 +1,138 @@
+[
+  {
+    "disciplina": "Português",
+    "tema": "Gramática",
+    "pergunta": "Qual é a frase em que o adjetivo concorda corretamente com o nome \"casa\"?",
+    "opcoes": [
+      "A casa é bonita.",
+      "A casa é bonito.",
+      "O casa é bonita.",
+      "O casa é bonito."
+    ],
+    "resposta_certa": "A casa é bonita.",
+    "explicacao": "O adjetivo tem de concordar com o nome.",
+    "explicacao_muito_detalhada": "A resposta certa é \"A casa é bonita.\" porque o adjetivo tem de concordar em género com o nome. Se o nome é feminino, o adjetivo fica no feminino. Se é masculino, fica no masculino.",
+    "dica_memorizacao": "Primeiro vê se o nome é masculino ou feminino.",
+    "dificuldade": "fácil",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "Português",
+    "tema": "Gramática",
+    "pergunta": "Qual destas frases está no passado?",
+    "opcoes": [
+      "O João cantou ontem.",
+      "O João canta agora.",
+      "O João vai cantar amanhã.",
+      "O João irá cantar depois."
+    ],
+    "resposta_certa": "O João cantou ontem.",
+    "explicacao": "O passado indica uma ação que já aconteceu.",
+    "explicacao_muito_detalhada": "A resposta certa é \"O João cantou ontem.\" porque \"cantou\" está no pretérito perfeito, que mostra uma ação já terminada. As outras frases estão no presente ou no futuro.",
+    "dica_memorizacao": "Palavras como ontem ajudam a descobrir o passado.",
+    "dificuldade": "média",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "Português",
+    "tema": "Gramática",
+    "pergunta": "Qual é o plural correto de \"farol\"?",
+    "opcoes": [
+      "faróis",
+      "farols",
+      "faroles",
+      "faroões"
+    ],
+    "resposta_certa": "faróis",
+    "explicacao": "Cada palavra tem a sua forma correta no plural.",
+    "explicacao_muito_detalhada": "A resposta certa é \"faróis\" porque é o plural correto de \"farol\". As outras opções parecem possíveis, mas não respeitam a forma certa desta palavra.",
+    "dica_memorizacao": "Nem todos os plurais se fazem da mesma maneira.",
+    "dificuldade": "difícil",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "Matemática",
+    "tema": "Operações",
+    "pergunta": "Quanto é 12 + 5?",
+    "opcoes": [
+      "17",
+      "18",
+      "16",
+      "27"
+    ],
+    "resposta_certa": "17",
+    "explicacao": "Na adição, juntas duas quantidades.",
+    "explicacao_muito_detalhada": "A resposta certa é 17 porque 12 + 5 = 17. As outras opções resultam de uma conta errada.",
+    "dica_memorizacao": "Podes somar por dezenas e unidades.",
+    "dificuldade": "fácil",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "Matemática",
+    "tema": "Operações",
+    "pergunta": "Quanto é 5 × 8?",
+    "opcoes": [
+      "40",
+      "45",
+      "13",
+      "39"
+    ],
+    "resposta_certa": "40",
+    "explicacao": "Multiplicar é somar o mesmo número várias vezes.",
+    "explicacao_muito_detalhada": "A resposta certa é 40 porque 5 × 8 = 40. Podes pensar na tabuada ou em somas repetidas.",
+    "dica_memorizacao": "Lembra-te da tabuada.",
+    "dificuldade": "difícil",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "Ciências Naturais",
+    "tema": "Corpo Humano",
+    "pergunta": "Qual é o órgão que bombeia o sangue pelo corpo?",
+    "opcoes": [
+      "coração",
+      "pulmão",
+      "fígado",
+      "estômago"
+    ],
+    "resposta_certa": "coração",
+    "explicacao": "O coração bombeia o sangue.",
+    "explicacao_muito_detalhada": "A resposta certa é \"coração\" porque é o órgão responsável por impulsionar o sangue através do sistema circulatório.",
+    "dica_memorizacao": "Coração = bomba do corpo.",
+    "dificuldade": "fácil",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "Inglês",
+    "tema": "Vocabulary",
+    "pergunta": "O que significa a palavra inglesa \"dog\"?",
+    "opcoes": [
+      "cão",
+      "casa",
+      "escola",
+      "livro"
+    ],
+    "resposta_certa": "cão",
+    "explicacao": "É uma pergunta de vocabulário básico em inglês.",
+    "explicacao_muito_detalhada": "A resposta certa é \"cão\" porque corresponde à tradução correta neste contexto. As outras opções são palavras reais, mas não significam o mesmo.",
+    "dica_memorizacao": "Associa palavras inglesas a objetos do dia a dia.",
+    "dificuldade": "fácil",
+    "embaralhar": true
+  },
+  {
+    "disciplina": "História e Geografia de Portugal",
+    "tema": "Geografia",
+    "pergunta": "Portugal fica em que continente?",
+    "opcoes": [
+      "Europa",
+      "Ásia",
+      "África",
+      "América"
+    ],
+    "resposta_certa": "Europa",
+    "explicacao": "Portugal é um país europeu.",
+    "explicacao_muito_detalhada": "A resposta certa é \"Europa\" porque Portugal faz parte do continente europeu. As outras opções são continentes reais, mas não correspondem à localização de Portugal.",
+    "dica_memorizacao": "Portugal está no sudoeste da Europa.",
+    "dificuldade": "fácil",
+    "embaralhar": true
+  }
+]
